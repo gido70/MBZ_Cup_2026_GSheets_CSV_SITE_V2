@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>بطولة كأس منصور بن زايد 2026</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-tournament.svg">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-logos">
+        <img class="logo" src="assets/img/logo-committee-white.svg" alt="شعار اللجنة" />
+      </div>
+
+      <div class="brand">
+        <div class="brand-title">بطولة كأس منصور بن زايد 2026</div>
+        <div class="small">واجهة عامة – بيانات مباشرة من Google Sheets CSV</div>
+      </div>
+
+      <div class="topbar-logos">
+        <img class="logo" src="assets/img/logo-cup-white.svg" alt="شعار البطولة" />
+      </div>
+
+      <nav class="nav">
+        <a class="nav-link active" href="index.html">الرئيسية</a>
+        <a class="nav-link" href="group.html?g=A">المجموعة A</a>
+        <a class="nav-link" href="group.html?g=B">المجموعة B</a>
+        <a class="nav-link" href="group.html?g=C">المجموعة C</a>
+        <a class="nav-link" href="group.html?g=D">المجموعة D</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-label="صورة البطولة">
+      <div class="hero-bg"><img src="assets/img/bg-hero.svg" alt=""></div>
+      <div class="hero-inner">
+        <div class="hero-logos">
+          <img class="logo" src="assets/img/logo-committee-white.svg" alt="">
+          <div class="hero-logos-center">
+            <img class="logo" src="assets/img/logo-tournament.svg" alt="">
+          </div>
+          <img class="logo" src="assets/img/logo-cup-white.svg" alt="">
+        </div>
+
+        <h1>بطولة كأس منصور بن زايد 2026</h1>
+        <p>سيتم عرض آخر المباريات وترتيب المجموعات تلقائيًا من ملف Google Sheets المنشور كـ CSV.</p>
+
+        <div class="btns">
+          <a class="btn primary" href="group.html?g=A">عرض المجموعة A</a>
+          <a class="btn" href="group.html?g=B">عرض المجموعة B</a>
+          <a class="btn" href="group.html?g=C">عرض المجموعة C</a>
+          <a class="btn" href="group.html?g=D">عرض المجموعة D</a>
+        </div>
+
+        <div id="loadError" class="note hidden"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="section-title">آخر المباريات (حسب التاريخ/الوقت)</div>
+        <div class="badge"><span id="latestCount">0</span></div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>الكود</th>
+              <th>المجموعة</th>
+              <th>التاريخ</th>
+              <th>الوقت</th>
+              <th>الفريق 1</th>
+              <th>النتيجة</th>
+              <th>الفريق 2</th>
+              <th>تفاصيل</th>
+            </tr>
+          </thead>
+          <tbody id="latestBody">
+            <tr><td colspan="8" class="small">... جاري التحميل</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="footer">© GitHub Pages — بطولة كأس منصور بن زايد 2026</div>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
